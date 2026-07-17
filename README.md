@@ -10,3 +10,4 @@ Program should be written in c thus should be run as following:
 
 - gcc -o poker poker.c
 - ./poker KQ23Q TA3J7 => First hand wins!
+- ./poker => run automatic tests
